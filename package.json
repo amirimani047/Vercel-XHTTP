@@ -3,5 +3,10 @@
   "version": "1.0.0",
   "description": "Edge-runtime XHTTP relay for Xray/V2Ray on Vercel",
   "private": true,
-  "license": "MIT"
+  "license": "MIT",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
 }
