@@ -40,7 +40,7 @@ A minimal relay running on **Vercel Edge Functions** that forwards **XHTTP** tra
 - فقط یه کانفیگ آماده (vless/vmess) از فروشنده گرفتی
 - کانفیگت WebSocket / gRPC / Reality / Trojan / TCP هست
 - می‌خوای بدون VPS فقط با Vercel پروکسی بسازی
-- **ترافیک سنگین** داری (استریم 4K، دانلود حجیم، torrent، چندکاربره) — چون **Fast Origin Transfer در Hobby خیلی زود تموم می‌شه** و حساب Pause می‌شه
+- **ترافیک سنگین** داری (استریم 4K، دانلود حجیم، دانلود سنگین، چندکاربره) — چون **Fast Origin Transfer در Hobby خیلی زود تموم می‌شه** و حساب Pause می‌شه
 
 ✅ **به دردت می‌خوره** اگر:
 - VPS داری یا می‌خوای بگیری
